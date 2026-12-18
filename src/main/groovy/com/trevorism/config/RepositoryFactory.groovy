@@ -28,7 +28,7 @@ class RepositoryFactory {
 
     @Singleton
     @Named("user")
-    Repository<User> userRepository(SecureHttpClient secureHttpClient) {
-        new FastDatastoreRepository<User>(User, secureHttpClient)
+    Repository<User> userRepository() {
+        new FastDatastoreRepository<User>(User)
     }
 }
