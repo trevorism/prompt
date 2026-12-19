@@ -1,3 +1,7 @@
+## 1.3.1
+
+Read the user list with prompt's own app token instead of the signed-in user's, ahead of the datastore restricting user records to platform callers.
+
 ## 1.3.0
 
 Questions can expect a number. Set `answerType` to `number`, with an optional `unit`, `minValue` and `maxValue`; the answer card then shows a number input, and the answer is checked on the server and stored with a numeric `value`.
